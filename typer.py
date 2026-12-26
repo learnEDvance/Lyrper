@@ -1,6 +1,5 @@
 import msvcrt
 
-seq=''
 totype=[]
 i=0
 print("Type here->")
