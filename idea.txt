@@ -1,1 +1,8 @@
-math games woohoo!
+TITLE-lyrper
+IDEA-type faster than the lyrics play to win
+GOAL:finish typing out songs before they end.
+GAMEPLAY:
+-you are given 9 options of correct words to continue the song.
+-choosing the correct option will give you 1 second
+-choosing the wrong option will make you wait 1 sec before you retry the same thing.
+-the song must never pause, or its game over.
