@@ -13,8 +13,18 @@ lyrics(window):
 3. 2 markers(plr and play head)
 4. current line for player is green
 5. played lyrics are coloured like hay being burnt, with older played lyric lines being darker till they go black.
-6.scrolling of lyrics required.
-7.play head marker flashes when it is <=2 lines away from the player.
+6. scrolling of lyrics required.
+7. play head marker flashes when it is <=2 lines away from the player.
 8. ____ at the end of current lyric.
 choosing(window):
-1.
+1. current lyrics line is presented at top with ___ at end
+2. 4 options with options. all numbered.
+3. if correct option selected, lyric line and selected option goes green. then all except lyric line is changed.
+4. on wrong option selected, all options and lyric line are coloured red. selected option disappears. the rest is still kept for choosing.
+info window:
+1. a disc(maybe spinning), to show song time. coloured red for played sections, green for plr banked lyrics, and white for remaining lyrics/time.
+2. title and artist in blue(idk why)
+3. stats like banked time, time multiplier,song level, etc.
+border lines:
+1. white by default
+2. green when player is safe,yellow when playhead is close to the player and flashing white and red to signal danger.
