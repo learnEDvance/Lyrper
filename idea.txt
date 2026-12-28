@@ -2,7 +2,19 @@ TITLE-lyrper
 IDEA-type faster than the lyrics play to win
 GOAL:finish typing out songs before they end.
 GAMEPLAY:
--you are given 9 options of correct words to continue the song.
+-you are given 4 options of correct words to continue the song.
 -choosing the correct option will give you 1 second
 -choosing the wrong option will make you wait 1 sec before you retry the same thing.
 -the song must never pause, or its game over.
+FEATURES:
+lyrics(window):
+1. full lyrics.
+2. old sung lyrics are removed.
+3. 2 markers(plr and play head)
+4. current line for player is green
+5. played lyrics are coloured like hay being burnt, with older played lyric lines being darker till they go black.
+6.scrolling of lyrics required.
+7.play head marker flashes when it is <=2 lines away from the player.
+8. ____ at the end of current lyric.
+choosing(window):
+1.
